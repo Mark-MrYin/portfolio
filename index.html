@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>殷跃的作品集 · 游戏设计与影像创作</title>
+<meta name="description" content="北京邮电大学数字媒体技术专业学生殷跃的个人作品集。在线试玩《弹球斗士》，观看《捡回你的火力》《灵异调查局》实机演示与两部 AI 短片。">
+<meta name="theme-color" content="#1538cf">
+<link rel="canonical" href="https://mark-mryin.github.io/portfolio/">
+<meta property="og:title" content="殷跃的游戏设计与影像作品集">
+<meta property="og:type" content="website">
+<meta property="og:description" content="三款游戏、两部 AI 短片。看实机演示，或在浏览器里来一场弹球对战。">
+<meta property="og:image" content="https://mark-mryin.github.io/portfolio/assets/recall.jpg">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="main.css">
+<script src="app.js" defer></script>
+</head>
+<body id="top">
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 3.5q0-1.6 1.6-.7l15 8.3q1.5.9 0 1.8l-15 8.3Q5 22 5 20.4Z"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m4 4 16 16M20 4 4 20"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 2v14m-6-6 6 6 6-6M3 21h18"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></symbol>
+<symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5H5m14 0v14"/></symbol>
+</svg>
+<header class="mast pad">
+<a class="brand" href="#top"><img src="mark.svg" width="40" height="40" alt=""><span>殷跃 <b>YIN YUE</b></span></a>
+<nav aria-label="主导航"><a href="#games">游戏项目</a><a href="#films">AI 短片</a><a href="#about">关于我</a></nav>
+<a class="btn save" href="portfolio.pdf" download="殷跃_游戏设计与影像作品集.pdf"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#down"/></svg><span>下载<span class="wide">作品集</span> PDF</span></a>
+</header>
+<main>
+<section class="hero pad" aria-labelledby="title">
+<h1 id="title"><span>游戏设计</span> <span>影像创作</span></h1>
+<div class="intro"><p>我是殷跃，北邮数字媒体技术专业学生。这里收录了三款游戏和两部短片。</p><a href="#games" class="jump">浏览作品 <svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#arrow"/></svg></a></div>
+<div class="reel" aria-label="作品放映带" role="group">
+<a class="frame current" href="assets/recall.mp4" data-movie="recall" data-name="捡回你的火力" aria-label="播放《捡回你的火力》" ><img src="assets/recall.jpg" width="1600" height="900" alt="举起战斧的独眼机器人，身后是橘红色的太阳" fetchpriority="high"></a><a class="frame next" href="assets/pinball.mp4" data-movie="pinball" data-name="弹球斗士" aria-label="播放《弹球斗士》" tabindex="-1" aria-hidden="true"><img src="assets/pinball.jpg" width="1600" height="900" alt="蓝色与红色弹球在霓虹光束中对撞" ></a><a class="frame " href="assets/lingyi.mp4" data-movie="lingyi" data-name="灵异调查局" aria-label="播放《灵异调查局》" tabindex="-1" aria-hidden="true"><img src="assets/lingyi.jpg" width="1600" height="900" alt="红衣鬼影与站在她面前的调查员" ></a><a class="frame " href="assets/bank.mp4" data-movie="bank" data-name="道德银行" aria-label="播放《道德银行》" tabindex="-1" aria-hidden="true"><img src="assets/bank.jpg" width="1600" height="900" alt="围观者举起手机拍摄戴眼镜的男人" ></a><a class="frame prev" href="assets/0205.mp4" data-movie="0205" data-name="0205" aria-label="播放《0205》" tabindex="-1" aria-hidden="true"><img src="assets/0205.jpg" width="1600" height="900" alt="冷白色房间里，受审者和审讯者隔桌相对" ></a>
+</div>
+<div class="selector"><a id="current-play" class="now" href="assets/recall.mp4" data-name="捡回你的火力" data-movie="recall" aria-label="播放捡回你的火力"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#play"/></svg><span aria-live="polite">捡回你的火力</span></a>
+<div class="controls" hidden><button type="button" data-delta="-1" aria-label="上一部作品"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#arrow"/></svg></button><button type="button" data-delta="1" aria-label="下一部作品"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#arrow"/></svg></button></div></div>
+</section>
+<div class="works" id="games">
+<div class="finder pad"><h2>游戏项目</h2><nav aria-label="选择游戏"><a href="#recall">捡回你的火力</a><a href="#pinball">弹球斗士</a><a href="#lingyi">灵异调查局</a></nav></div>
+<article class="project pad recall" id="recall">
+<div class="story">
+<h3>捡回你的火力</h3>
+<p class="credit">Godot 动作游戏<br>玩法设计、武器系统与原型迭代</p>
+<h4>武器扔出去了，你要怎么捡回来？</h4><p>我把一次攻击拆成投出和回收两步。投出长矛后，玩家可以绕到敌人侧面，捡起长矛向前突刺。换成战斧，就要想办法让敌人在落点附近聚拢，再用旋斩收尾。</p><p>我为 8 种武器设计了不同的回收效果。每次升级时，系统根据当前武器和已选能力，从 58 项强化中筛出 4 项供玩家选择。</p>
+<div class="actions"><a href="assets/recall.mp4" data-movie="recall" data-name="捡回你的火力" class="watch "><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#play"/></svg>播放实机预告 <time>00:39</time></a></div>
+</div>
+<figure class="stage">
+<a class="large" href="assets/recall-hit.jpg" aria-label="放大捡回你的火力实机截图"><img loading="lazy" width="1440" height="810" src="assets/recall-hit.jpg" alt="战斧回收时的旋斩与敌人冲锋预警"></a>
+<figcaption><a href="assets/recall-hit.jpg" data-alt="战斧回收时的旋斩与敌人冲锋预警" aria-current="true">回收攻击</a><a href="assets/recall-build.jpg" data-alt="出战前选择武器和携带技能的界面" aria-current="false">出战配置</a><a class="expand" href="assets/recall-hit.jpg" aria-label="放大图片"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#external"/></svg></a></figcaption>
+</figure>
+</article><article class="project pad pinball" id="pinball">
+<div class="story">
+<h3>弹球斗士</h3>
+<p class="credit">Phaser 3 网页对战游戏<br>技能系统、战斗节奏与数值平衡</p>
+<h4>开战前选好三招，之后就看弹球的了。</h4><p>我把玩家的决策放在开战前。双方可以从 30 种技能中自由搭配，也可以轮流选秀。锁定阵容后，弹球自动对战，撞墙、对撞和受击都能触发技能。</p><p>一局最多 40 秒。为了让玩家看懂胜负是怎么发生的，我把技能贡献、双方生命曲线和关键时刻回放放在同一套结算流程里，方便下一局换个组合再试。</p>
+<div class="actions"><a class="btn" href="https://mark-mryin.github.io/pinball-fighters/" target="_blank" rel="noopener">同屏试玩 <svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#external"/></svg></a><a href="assets/pinball.mp4" data-movie="pinball" data-name="弹球斗士" class="watch "><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#play"/></svg>播放对战预告 <time>01:04</time></a></div>
+</div>
+<figure class="stage">
+<a class="large" href="assets/pinball-hit.jpg" aria-label="放大弹球斗士实机截图"><img loading="lazy" width="1440" height="810" src="assets/pinball-hit.jpg" alt="红蓝弹球交战，四面电墙向中间合围"></a>
+<figcaption><a href="assets/pinball-hit.jpg" data-alt="红蓝弹球交战，四面电墙向中间合围" aria-current="true">自动对战</a><a href="assets/pinball-cards.jpg" data-alt="双方轮流从三张技能牌里选择" aria-current="false">随机选秀</a><a href="assets/pinball-result.jpg" data-alt="对局结束时的生命曲线和关键时刻回放" aria-current="false">赛后回放</a><a class="expand" href="assets/pinball-hit.jpg" aria-label="放大图片"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#external"/></svg></a></figcaption>
+</figure>
+</article><article class="project pad lingyi" id="lingyi">
+<div class="story">
+<h3>灵异调查局</h3>
+<p class="credit">Unity 2D 调查撤离游戏<br>独立制作，负责玩法、任务与关卡设计</p>
+<h4>委托完成了，你还要继续搜吗？</h4><p>只有活着撤离，才能把物资和捕获的鬼带回基地。我设计了学校回收、随机地图封印和双层医院转运三种委托，每次出发都要为装备、药品和战利品分配有限的背包空间。</p><p>在医院，黑暗会让病床上的遗体加速躁动。玩家可以绕路恢复供电，也可以消耗理智值镇压。遗体一旦失控，转运任务就会变成与无面病患的战斗。</p>
+<div class="actions"><a href="assets/lingyi.mp4" data-movie="lingyi" data-name="灵异调查局" class="watch "><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#play"/></svg>播放实机宣传片 <time>04:00</time></a></div><p class="note">含闪烁、惊吓画面和剧情剧透。部分镜头使用演示存档。</p>
+</div>
+<figure class="stage">
+<a class="large" href="assets/lingyi-base.jpg" aria-label="放大灵异调查局实机截图"><img loading="lazy" width="1440" height="810" src="assets/lingyi-base.jpg" alt="调查员出勤前的夜间基地庭院"></a>
+<figcaption><a href="assets/lingyi-base.jpg" data-alt="调查员出勤前的夜间基地庭院" aria-current="true">夜间基地</a><a href="assets/lingyi-fight.jpg" data-alt="医院里与无面病患交战的现场" aria-current="false">医院鬼域</a><a class="expand" href="assets/lingyi-base.jpg" aria-label="放大图片"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#external"/></svg></a></figcaption>
+</figure>
+</article>
+</div>
+<section class="films pad" id="films">
+<h2>AI 短片</h2>
+<div class="movies"><article id="bank">
+<a class="still" href="assets/bank.mp4" data-movie="bank" data-name="道德银行" aria-label="播放短片《道德银行》"><img src="assets/bank.jpg" width="960" height="540" alt="围观者举起手机拍摄戴眼镜的男人" loading="lazy"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#play"/></svg></a>
+<div class="line"><h3>道德银行</h3><span>AI 动画短片，独立制作</span></div>
+<p>当善行可以兑换积分，一场被围观者拍下的救援，还能算是出于善意吗？</p><p>我独立完成世界观、剧本、20 个分镜和 AI 影像制作。用城市信息屏和积分榜交代规则，再把镜头推到人物脸上。</p>
+<p class="prize">第 20 届中国好创意·首届“紫金光影”微视听创新大赛 AI 漫剧单元二等奖</p>
+<a href="assets/bank.mp4" data-movie="bank" data-name="道德银行" class="watch "><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#play"/></svg>观看完整短片 <time>04:05</time></a>
+</article><article id="0205">
+<a class="still" href="assets/0205.mp4" data-movie="0205" data-name="0205" aria-label="播放短片《0205》"><img src="assets/0205.jpg" width="960" height="540" alt="冷白色房间里，受审者和审讯者隔桌相对" loading="lazy"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#play"/></svg></a>
+<div class="line"><h3>0205</h3><span>AI 科幻短片，团队作品</span></div>
+<p>一场审讯和一段家庭记忆交替展开。如果记忆可以复制，记忆里的感情还属于本人吗？</p><p>我参与剧本编写和后期剪辑，负责部分分镜与 AI 镜头。剪辑时用冷色的审讯室和暖色的家庭画面区分两条叙事线，逐步揭开仿生人的身份。</p>
+
+<a href="assets/0205.mp4" data-movie="0205" data-name="0205" class="watch "><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#play"/></svg>观看完整短片 <time>03:55</time></a>
+</article></div>
+</section>
+<section class="about pad" id="about">
+<h2>关于我</h2><div><h3>殷跃</h3>
+<p>北京邮电大学数字媒体技术专业本科生，预计 2028 年毕业。</p>
+<p>我用 Unity、Godot 和 Phaser 制作游戏原型，也写剧本、画分镜，用 AI 工具试验不同的镜头方案。在《捡回你的火力》里，我最先想弄清楚的是，玩家为什么愿意冒险冲进敌群去捡一把武器？</p>
+<a class="btn save" href="portfolio.pdf" download="殷跃_游戏设计与影像作品集.pdf"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#down"/></svg><span>下载<span class="wide">作品集</span> PDF</span></a></div>
+</section>
+</main>
+<footer class="pad"><span>殷跃的游戏设计与影像作品集</span><a href="#top">回到顶部 <svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#arrow"/></svg></a></footer>
+<dialog id="viewer" aria-labelledby="viewer-title">
+<div class="bar"><strong id="viewer-title">作品</strong><button class="dismiss" aria-label="关闭"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><use href="#close"/></svg></button></div>
+<div id="screen"><video id="player" playsinline controls preload="none"></video></div><div id="extra"></div>
+</dialog>
+</body>
+</html>
