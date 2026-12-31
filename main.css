@@ -130,9 +130,9 @@ dialog::backdrop{background:rgb(3 6 23/.9)}
  .mast .btn{min-height:44px;font-size:16px;padding-inline:14px}
  .wide{display:none}.brand{font-size:21px;gap:6px}.brand img{width:36px;height:36px}.brand b{display:inline;font-size:14px}
  .hero{height:auto;max-height:none;display:flex;flex-direction:column;gap:20px;padding-top:30px;padding-bottom:48px;--frame:min(90vw,620px);--gap:9px;--strip:23px}
- .hero h1{position:static;display:grid;order:1;gap:calc(var(--art) + 2 * var(--gap) + 2 * var(--strip) + 40px);transform:none;font-size:clamp(48px,12vw,70px)}
+ .hero h1{position:static;display:grid;grid-template-columns:1fr;justify-content:stretch;order:1;gap:calc(var(--art) + 2 * var(--gap) + 2 * var(--strip) + 40px);transform:none;font-size:clamp(48px,12vw,70px)}
  .hero h1 span:first-child{order:1}.hero h1 span:last-child{order:3;justify-self:end}
- .reel{position:absolute;top:calc(50px + clamp(48px,12vw,70px)*1.13);order:2;height:calc(var(--art) + 2 * var(--gap) + 2 * var(--strip));clip-path:none;align-self:center;left:50%;transform:translateX(-50%)}
+ .reel{position:absolute;top:calc(50px + clamp(48px,12vw,70px)*1.13);order:2;height:calc(var(--art) + 2 * var(--gap) + 2 * var(--strip));clip-path:none;bottom:auto;align-self:auto;left:50%;transform:translateX(-50%)}
  .intro,.selector{position:static;width:auto}
  .intro{order:5}.intro p{font-size:18px}.jump{margin-top:10px}
  .selector{order:4;flex-direction:row;align-items:center;justify-content:space-between}
@@ -171,7 +171,7 @@ dialog::backdrop{background:rgb(3 6 23/.9)}
 .frame.current:hover::after{transform:scale(1.1)}
 @media(min-width:761px) and (max-width:1050px){
  .hero{--strip:8vw;--gap:15px}
- .intro{width:29vw}
+ .intro{width:21.4vw}
  .intro p{font-size:17px}
  .story h4{text-wrap:balance}
 }
